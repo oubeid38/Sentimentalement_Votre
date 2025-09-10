@@ -1,0 +1,32 @@
+# Environnement virtuel
+.venv/
+venv/
+
+# Dataset IMDb
+aclImdb/
+aclImdb_v1.tar.gz
+
+# Modèle entraîné
+pipeline_sentiment.joblib
+
+# Fichiers Python temporaires
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers VS Code
+.vscode/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs et fichiers temporaires
+*.log
+*.tmp
+*.bak
+
+# Fichiers tests non essentiels
+essai.py
+correct_tp_sentiment.py
